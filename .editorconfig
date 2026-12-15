@@ -1,0 +1,89 @@
+# .editorconfig
+﻿# Remove the line below if you want to inherit .editorconfig settings from higher directories:
+root = true
+
+# ============================
+# Core (all files)
+# ============================
+[*]
+
+# Indentation and spacing:
+indent_size = 4
+indent_style = space
+tab_width = 4
+
+# New line preferences:
+trim_trailing_whitespace = true
+insert_final_newline = true
+end_of_line = lf
+
+# File encoding and line length:
+charset = utf-8
+max_line_length = 180
+
+# ============================
+# Markdown files
+# ============================
+[*.md]
+indent_size = 2
+tab_width = 2
+# Markdown usa "  " (2 espaços) no fim da linha para forçar quebra de linha,
+# então não remover trailing whitespace aqui:
+trim_trailing_whitespace = false
+
+# ============================
+# Go files
+# ============================
+[*.go]
+# gofmt é a autoridade sobre formatação em Go e SEMPRE usa tabs, nunca espaços.
+# Rodar `gofmt` / `goimports` no save torna a maioria destas regras redundante,
+# mas deixamos explícito para editores que não rodam gofmt automaticamente.
+indent_style = tab
+indent_size = 4
+tab_width = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+# gofmt não quebra linhas automaticamente; usamos isto apenas como referência
+# visual para revisão de código (ex.: golangci-lint lll), não como regra rígida:
+max_line_length = 120
+
+# ============================
+# go.mod / go.sum
+# ============================
+[{go.mod,go.sum}]
+indent_style = tab
+insert_final_newline = true
+
+# ============================
+# YAML files (docker-compose, GitHub Actions, k8s manifests)
+# ============================
+[*.{yml,yaml}]
+indent_size = 2
+tab_width = 2
+
+# ============================
+# JSON files
+# ============================
+[*.json]
+indent_size = 2
+tab_width = 2
+
+# ============================
+# Makefiles (Make exige tabs para os recipes)
+# ============================
+[Makefile]
+indent_style = tab
+
+# ============================
+# Protocol Buffers (se o projeto usar gRPC)
+# ============================
+[*.proto]
+indent_size = 2
+tab_width = 2
+
+# ============================
+# SQL (migrations)
+# ============================
+[*.sql]
+indent_size = 2
+tab_width = 2

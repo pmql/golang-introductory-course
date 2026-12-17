@@ -3,12 +3,12 @@ package main
 import (
 	"fmt"
 
-	"github.com/mequelim/golang-introductory-course/advanced"
-	controlFlow "github.com/mequelim/golang-introductory-course/controlflow"
-	"github.com/mequelim/golang-introductory-course/meet"
-	"github.com/mequelim/golang-introductory-course/structures"
-	goTypes "github.com/mequelim/golang-introductory-course/types"
-	"github.com/mequelim/golang-introductory-course/variablesandconstants"
+	"github.com/pmql/golang-introductory-course/advanced"
+	controlFlow "github.com/pmql/golang-introductory-course/controlflow"
+	"github.com/pmql/golang-introductory-course/meet"
+	"github.com/pmql/golang-introductory-course/structures"
+	goTypes "github.com/pmql/golang-introductory-course/types"
+	"github.com/pmql/golang-introductory-course/variablesandconstants"
 )
 
 func main() {
